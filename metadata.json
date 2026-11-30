@@ -8,7 +8,7 @@
     },
     "metaInternationalAi": {
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-ai-chat-%21cn.yaml",
-      "sha256": "340467b951ccba526c13ed73efe28959a3506e91cd6b8963e8ddcfbc4d54f882"
+      "sha256": "74b03e6bba7f835ba814ddb7a09e222587d617b0bae3e4bf8bf7cbc733c756b4"
     },
     "githubCopilot": {
       "url": "https://raw.githubusercontent.com/github/docs/main/content/copilot/reference/copilot-allowlist-reference.md",
@@ -18,7 +18,7 @@
       "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps",
       "liveExtractionUsed": true,
       "extractedDomainCount": 31,
-      "sha256": "2ddd95b1d81e40950585a28b916c5f33245e2c82051532de3910db47cc4d8b3a"
+      "sha256": "03d8e47b16b77a40a6e006a03b0aa85ecd414cc40461472ccf9a0baffd043499"
     },
     "openAiVoice": {
       "url": "https://openai.com/chatgpt-voice.json",
